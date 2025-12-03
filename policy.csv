@@ -1,0 +1,20 @@
+# ORG 1 Rules
+p,pm,org1,payroll,read
+p,pm,org1,payroll,write
+p,pm,org1,leave,approve
+
+p,hr,org1,payroll,read
+p,hr,org1,leave,approve
+
+p,developer,org1,payroll,read
+
+# ORG 2 Rules
+p,pm,org2,payroll,read
+p,pm,org2,payroll,write
+p,pm,org2,leave,read
+
+# User-role mapping
+g,alice,pm,org1
+g,bob,pm,org2
+g,sam,developer,org1
+g,john,hr,org1
